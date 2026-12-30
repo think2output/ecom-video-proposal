@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI video ads proposal by Jenny</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EEF0EE; --card:#FAFBFA; --ink:#121514; --mute:#626A66; --line:#D3D8D4; --accent:#1F3BFF;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--body)}
+img,video{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+p{margin:0}
+a{color:inherit}
+a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.mono{font:500 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:20px 0;border-bottom:1px solid var(--line);color:var(--mute)}
+.top b{color:var(--ink);font-weight:500}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;padding:44px 0 40px;align-items:end}
+.hero h1{font-size:clamp(38px,5.6vw,76px);line-height:.98;font-weight:700}
+.hero h1 span{color:var(--accent)}
+.lede{margin-top:28px;max-width:34em;color:#2B302E}
+.stat{border-top:2px solid var(--ink);padding-top:16px}
+.stat .n{font:700 clamp(56px,8vw,104px)/.95 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.stat p{margin-top:10px;color:var(--mute);max-width:22em}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:28px;padding:32px 0 28px}}
+
+.cover{background:#101312;color:#F1F3F1;--mute:#9AA39E;--line:#2C3230;--accent:#7C8DFF;padding-bottom:64px}
+.cover .top b{color:#F1F3F1}
+.cover .lede{color:#D5DAD7}
+.cover .stat{border-top-color:#F1F3F1}
+
+.clips-cap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--mute);margin-bottom:14px}
+.clips-cap b{color:var(--accent);font-weight:500}
+.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.clip{margin:0;min-width:0}
+.clip video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:4px;background:#1B1F1D}
+.clip figcaption{margin-top:12px}
+.clip figcaption b{display:block;font:700 19px/1.2 var(--display);letter-spacing:-.01em}
+.clip figcaption span{display:block;margin-top:4px;color:var(--mute);font-size:14.5px}
+@media (max-width:680px){
+  .clips{grid-auto-flow:column;grid-auto-columns:72%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 8px;-webkit-overflow-scrolling:touch}
+  .clip{scroll-snap-align:center}
+}
+</style>
+<div class="cover">
+<div class="wrap">
+  <div class="top mono">
+    <span><b>ADDBLANK</b> / Jenny</span>
+    <span>Prepared for your job post: AI Video Expert for Ecom Ads</span>
+    <span>December 2026</span>
+  </div>
+  <header class="hero">
+    <div>
+      <h1>Your clothing in.<br><span>Realistic</span> AI video ads out.</h1>
+      <p class="lede">I'm Jenny, an AI visual designer based in South Korea. I put this page together for your ecom ads job, with the work closest to what you described: real clothing pieces placed on AI models, in video and in stills.</p>
+    </div>
+    <div class="stat">
+      <div class="n">10,185</div>
+      <p>AI images generated in the last 12 months, on Higgsfield alone.</p>
+    </div>
+  </header>
+
+  <div class="clips-cap mono"><span><b>&rarr;</b> AI video clips. The people are AI-generated.</span><span>Plays muted, on loop</span></div>
+  <div class="clips">
+    <figure class="clip">
+      <video src="video/tryon.mp4" poster="video/tryon.jpg" width="720" height="1280" muted loop playsinline autoplay preload="metadata" aria-label="A man changes from a grey T-shirt into a brown rib knit sweater in a hallway"></video>
+      <figcaption><b>Try-on clip</b><span>Tee to rib knit in one take, shot like a phone video.</span></figcaption>
+    </figure>
+    <figure class="clip">
+      <video src="video/fleece.mp4" poster="video/fleece.jpg" width="720" height="1280" muted loop playsinline autoplay preload="metadata" aria-label="A man in a cream fleece zip hoodie standing on a street, hands going into the pockets"></video>
+      <figcaption><b>Street clip</b><span>Fleece zip hoodie. The pile texture holds as he moves.</span></figcaption>
+    </figure>
+    <figure class="clip">
+      <video src="video/clogs.mp4" poster="video/clogs.jpg" width="720" height="1280" muted loop playsinline autoplay preload="metadata" aria-label="A man walking across snow in black quilted winter clogs"></video>
+      <figcaption><b>Walking clip</b><span>Quilted winter clogs on snow, on foot and in motion.</span></figcaption>
+    </figure>
+  </div>
+</div>
+</div>
+
+<style>
+.sec{padding-top:56px;padding-bottom:56px;border-top:1px solid var(--line)}
+.cover + .sec{border-top:0}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;margin-bottom:36px;align-items:end}
+.sec-head h2{font-size:clamp(28px,3.6vw,44px);line-height:1.05;font-weight:700}
+.sec-head p{color:var(--mute);max-width:32em}
+@media (max-width:760px){.sec-head{grid-template-columns:1fr}}
+.pair{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.shots{display:grid;grid-template-columns:minmax(0,.8fr) 28px minmax(0,1fr);gap:10px;align-items:center}
+.shot{position:relative;min-width:0}
+.shot img,.shot video{width:100%;border-radius:3px;background:#DDE1DE}
+.tag{position:absolute;left:8px;top:8px;background:var(--card);color:var(--ink);padding:4px 7px;border-radius:2px;font:500 10.5px/1.2 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.tag.out{background:var(--accent);color:#fff}
+.arrow{font:500 22px/1 var(--mono);color:var(--accent);text-align:center}
+.pair h3{font-size:22px;font-weight:700}
+.pair p{color:var(--mute);font-size:15.5px;margin-top:6px}
+.pair p b{color:var(--ink);font-weight:600}
+.lead .shots{grid-template-columns:minmax(0,1.5fr) 28px minmax(0,.72fr)}
+.flow .shots{grid-template-columns:minmax(0,.82fr) 28px minmax(0,1fr) 28px minmax(0,1fr)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+@media (max-width:1020px){.grid{grid-template-columns:1fr}}
+@media (max-width:520px){
+  .shots,.lead .shots,.flow .shots{grid-template-columns:1fr}
+  .arrow{transform:rotate(90deg);padding:2px 0}
+  .pair{padding:14px}
+}
+.note{margin-top:18px;color:var(--mute);font-size:14px}
+</style>
+<section class="wrap sec">
+  <div class="sec-head">
+    <h2>From product photo to video</h2>
+    <p>How one piece moves through my process. A plain product photo becomes an AI still, and the still becomes a clip you can cut into an ad.</p>
+  </div>
+  <article class="pair flow">
+    <div class="shots">
+      <div class="shot"><img src="img/shoes-ref.jpg" width="1000" height="1435" alt="Product shot of black quilted winter clogs with fleece lining"><span class="tag">Product photo</span></div>
+      <div class="arrow" aria-hidden="true">&rarr;</div>
+      <div class="shot"><img src="img/shoes-out.jpg" width="1000" height="1791" loading="lazy" alt="The same clogs worn by a model standing on snow"><span class="tag out">AI still</span></div>
+      <div class="arrow" aria-hidden="true">&rarr;</div>
+      <div class="shot"><video src="video/clogs.mp4" poster="video/clogs.jpg" width="720" height="1280" muted loop playsinline autoplay preload="metadata" aria-label="The same clogs in a walking video clip on snow"></video><span class="tag out">AI video</span></div>
+    </div>
+    <div>
+      <h3>Quilted winter clogs</h3>
+      <p><b>Kept:</b> ribbed wave quilting, sole shape and proportions, from the product photo through to the moving clip.</p>
+    </div>
+  </article>
+</section>
+
+<section class="wrap sec">
+  <div class="sec-head">
+    <h2>Real pieces, kept accurate</h2>
+    <p>Real photo in, AI image out. Each pair shows the reference and the image I made from it. The models in the outputs are AI-generated.</p>
+  </div>
+
+  <article class="pair lead">
+    <div class="shots">
+      <div class="shot"><img src="img/jackets-ref.jpg" width="1000" height="670" loading="lazy" alt="Flat product shots of a fleece jacket in ten colours"><span class="tag">Reference</span></div>
+      <div class="arrow" aria-hidden="true">&rarr;</div>
+      <div class="shot"><img src="img/jackets-out.jpg" width="1000" height="1791" loading="lazy" alt="The same fleece jackets hanging on a rack in a shop, with a man browsing them"><span class="tag out">AI output</span></div>
+    </div>
+    <div>
+      <h3>Fleece jacket range, flat product shots to in-store scene</h3>
+      <p><b>Kept:</b> pile texture, curved side seams, collar and zip shape, consistent across the colour range in one frame.</p>
+    </div>
+  </article>
+
+  <div class="grid">
+    <article class="pair">
+      <div class="shots">
+        <div class="shot"><img src="img/pants-ref.jpg" width="1000" height="1000" loading="lazy" alt="Brown fleece track pants with black side stripes, photographed on a terrace"><span class="tag">Reference</span></div>
+        <div class="arrow" aria-hidden="true">&rarr;</div>
+        <div class="shot"><img src="img/pants-out.jpg" width="1000" height="1778" loading="lazy" alt="The same brown fleece pants worn by a model on a city street"><span class="tag out">AI output</span></div>
+      </div>
+      <div>
+        <h3>Fleece track pants</h3>
+        <p><b>Kept:</b> double side stripe, drawcord with metal tips, the way the fabric stacks at the hem.</p>
+      </div>
+    </article>
+
+    <article class="pair">
+      <div class="shots">
+        <div class="shot"><img src="img/hoodie-ref.jpg" width="1000" height="1000" loading="lazy" alt="Grey-blue fleece zip hoodie photographed in a garden"><span class="tag">Reference</span></div>
+        <div class="arrow" aria-hidden="true">&rarr;</div>
+        <div class="shot"><img src="img/hoodie-out.jpg" width="1000" height="1791" loading="lazy" alt="The same fleece hoodie worn by a model in front of a steel doorway"><span class="tag out">AI output</span></div>
+      </div>
+      <div>
+        <h3>Fleece zip hoodie</h3>
+        <p><b>Kept:</b> pile direction, zip pull, pocket placement, the exact grey-blue shade.</p>
+      </div>
+    </article>
+
+    <article class="pair">
+      <div class="shots">
+        <div class="shot"><img src="img/cord-ref.jpg" width="1000" height="1000" loading="lazy" alt="Navy corduroy wide pants with a leather patch on the back pocket"><span class="tag">Reference</span></div>
+        <div class="arrow" aria-hidden="true">&rarr;</div>
+        <div class="shot"><img src="img/cord-out.jpg" width="1000" height="1791" loading="lazy" alt="The same corduroy pants worn by a model on a campus path in autumn"><span class="tag out">AI output</span></div>
+      </div>
+      <div>
+        <h3>Corduroy wide pants</h3>
+        <p><b>Kept:</b> rib width, back pocket with leather patch, deep navy colour.</p>
+      </div>
+    </article>
+  </div>
+  <p class="note">Brand names are left out. Images are shown for this proposal only.</p>
+</section>
+
+<style>
+.looks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.looks img{width:100%;border-radius:4px;background:#DDE1DE}
+@media (max-width:760px){.looks{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+</style>
+<section class="wrap sec">
+  <div class="sec-head">
+    <h2>Womenswear and activewear</h2>
+    <p>Studio and lifestyle stills in a campaign look. Natural skin, fabric that stretches and folds the way it should, and one consistent styling across the set.</p>
+  </div>
+  <div class="looks">
+    <img src="img/active-1.jpg" width="880" height="1168" loading="lazy" alt="A woman in a black sports bra and brown leggings stretching forward against a green studio backdrop">
+    <img src="img/active-2.jpg" width="880" height="1168" loading="lazy" alt="A woman in a navy zip jacket and black shorts holding a pilates ball in a sunlit room">
+    <img src="img/active-3.jpg" width="880" height="1168" loading="lazy" alt="A woman in a black two-piece set holding a floor stretch on a white studio background">
+    <img src="img/active-4.jpg" width="880" height="1168" loading="lazy" alt="A woman in a brown tank and flared pants sitting on a pilates reformer">
+  </div>
+  <p class="note">Concept work for a sample brand of my own. The models are AI-generated.</p>
+</section>
+
+<style>
+.styled{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px 56px;align-items:center}
+.styled .shots{grid-template-columns:minmax(0,.75fr) 28px minmax(0,1fr)}
+.styled h2{font-size:clamp(28px,3.6vw,44px);line-height:1.05;font-weight:700}
+.styled .prose{margin-top:20px}
+@media (max-width:760px){.styled{grid-template-columns:1fr}}
+@media (max-width:520px){.styled .shots{grid-template-columns:1fr}}
+</style>
+<section class="wrap sec">
+  <div class="styled">
+    <div class="shots">
+      <div class="shot"><img src="img/beauty-ref.jpg" width="1000" height="1000" loading="lazy" alt="Product shot of a peach serum bottle on white"><span class="tag">Reference</span></div>
+      <div class="arrow" aria-hidden="true">&rarr;</div>
+      <div class="shot"><img src="img/beauty-out.jpg" width="1000" height="1337" loading="lazy" alt="A model holding the same serum bottle next to her face in warm sunlight"><span class="tag out">AI output</span></div>
+    </div>
+    <div>
+      <h2>Other products too</h2>
+      <div class="prose">
+        <p>The same process works outside apparel. Here the bottle shape, cap colour and label text carry over into a styled close-up with natural skin and light.</p>
+      </div>
+      <p class="note">Concept work for a sample brand of my own.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.next{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:start}
+.next h2{font-size:clamp(32px,4.4vw,56px);line-height:1.02;font-weight:700}
+.next p{max-width:32em;font-size:19px;line-height:1.5;color:#2B302E}
+.next p+p{margin-top:14px}
+@media (max-width:760px){.next{grid-template-columns:1fr}}
+.sign{padding-top:48px;padding-bottom:72px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
+.sign .name{font:700 clamp(36px,5vw,60px)/1 var(--display);letter-spacing:-.03em}
+.sign p{color:var(--mute);margin-top:10px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:4px}
+.btn:hover{background:#1228C9}
+</style>
+<section class="wrap sec">
+  <div class="next">
+    <h2>Start with one clip</h2>
+    <div>
+      <p>I'd like to hear what kind of ads you have in mind.</p>
+      <p>A simple way to begin: send me one clothing piece and we run a small paid test, one short clip. If it looks real enough to run as an ad, we continue from there.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap sign">
+  <div>
+    <div class="name">Jenny</div>
+    <p>AI Visual &amp; Creative Designer, ADDBLANK<br>Based in South Korea</p>
+  </div>
+  <a class="btn" href="https://www.upwork.com/freelancers/~016999be613fe19f01">View my Upwork profile</a>
+</footer>
+
+<script>
+(function(){
+  var vids=[].slice.call(document.querySelectorAll('video'));
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    vids.forEach(function(v){v.removeAttribute('autoplay');v.pause();v.controls=true;});
+    return;
+  }
+  if(!('IntersectionObserver' in window)) return;
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){var p=e.target.play();if(p&&p.catch)p.catch(function(){e.target.controls=true;});}
+      else e.target.pause();
+    });
+  },{threshold:.25});
+  vids.forEach(function(v){io.observe(v);});
+})();
+</script>
+</body>
+</html>
