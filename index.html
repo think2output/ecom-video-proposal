@@ -31,69 +31,61 @@ a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offs
 <body>
 
 <style>
+.cover{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:max(100svh,700px);background:#101312;color:#F4F5F4;--mute:#C3C9C5;--line:rgba(244,245,244,.28);--accent:#9AA7FF}
+.bg{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.bg video{width:100%;height:100%;object-fit:cover;object-position:50% 18%;border-radius:0}
+.cover::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(16,19,18,.82) 0,rgba(16,19,18,.28) 14%,rgba(16,19,18,0) 30%,rgba(16,19,18,.5) 52%,rgba(16,19,18,.93) 76%,#101312 100%)}
+.cover .wrap{position:relative;z-index:1;width:100%;flex:1;display:flex;flex-direction:column}
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:20px 0;border-bottom:1px solid var(--line);color:var(--mute)}
-.top b{color:var(--ink);font-weight:500}
-.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;padding:44px 0 40px;align-items:end}
-.hero h1{font-size:clamp(38px,5.6vw,76px);line-height:.98;font-weight:700}
+.top b{color:#F4F5F4;font-weight:500}
+.hero{margin-top:auto;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr);gap:40px 64px;align-items:end;padding:120px 0 64px}
+.hero h1{font-size:clamp(52px,9.2vw,136px);line-height:.9;font-weight:700;letter-spacing:-.035em}
 .hero h1 span{color:var(--accent)}
-.lede{margin-top:28px;max-width:34em;color:#2B302E}
-.stat{border-top:2px solid var(--ink);padding-top:16px}
-.stat .n{font:700 clamp(56px,8vw,104px)/.95 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-.stat p{margin-top:10px;color:var(--mute);max-width:22em}
-@media (max-width:760px){.hero{grid-template-columns:1fr;gap:28px;padding:32px 0 28px}}
+.lede{margin-top:32px;max-width:33em;font-size:19px;line-height:1.5;color:#E3E7E4}
+.stat{border-top:2px solid #F4F5F4;padding-top:14px}
+.stat .n{font:700 clamp(44px,5vw,68px)/1 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stat p{margin-top:8px;color:var(--mute);font-size:15.5px;max-width:18em}
+@media (max-width:760px){
+  .bg{grid-template-columns:1fr}
+  .bg video:nth-child(n+2){display:none}
+  .hero{grid-template-columns:1fr;gap:32px;padding:96px 0 44px}
+  .lede{font-size:17px;margin-top:24px}
+}
 
-.cover{background:#101312;color:#F1F3F1;--mute:#9AA39E;--line:#2C3230;--accent:#7C8DFF;padding-bottom:64px}
-.cover .top b{color:#F1F3F1}
-.cover .lede{color:#D5DAD7}
-.cover .stat{border-top-color:#F1F3F1}
-
-.clips-cap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--mute);margin-bottom:14px}
-.clips-cap b{color:var(--accent);font-weight:500}
 .clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .clip{margin:0;min-width:0}
-.clip video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:4px;background:#1B1F1D}
+.clip video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:4px;background:#DDE1DE}
 .clip figcaption{margin-top:12px}
 .clip figcaption b{display:block;font:700 19px/1.2 var(--display);letter-spacing:-.01em}
-.clip figcaption span{display:block;margin-top:4px;color:var(--mute);font-size:14.5px}
+.clip figcaption span{display:block;margin-top:4px;color:var(--mute);font-size:15px}
 @media (max-width:680px){
   .clips{grid-auto-flow:column;grid-auto-columns:72%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 8px;-webkit-overflow-scrolling:touch}
   .clip{scroll-snap-align:center}
 }
 </style>
 <div class="cover">
-<div class="wrap">
-  <div class="top mono">
-    <span><b>ADDBLANK</b> / Jenny</span>
-    <span>Prepared for your job post: AI Video Expert for Ecom Ads</span>
-    <span>December 2026</span>
+  <div class="bg" aria-hidden="true">
+    <video src="video/tryon.mp4" poster="video/tryon.jpg" muted loop playsinline preload="metadata" tabindex="-1"></video>
+    <video src="video/fleece.mp4" poster="video/fleece.jpg" muted loop playsinline preload="metadata" tabindex="-1"></video>
+    <video src="video/clogs.mp4" poster="video/clogs.jpg" muted loop playsinline preload="metadata" tabindex="-1"></video>
   </div>
-  <header class="hero">
-    <div>
-      <h1>Your clothing in.<br><span>Realistic</span> AI video ads out.</h1>
-      <p class="lede">I'm Jenny, an AI visual designer based in South Korea. I put this page together for your ecom ads job, with the work closest to what you described: real clothing pieces placed on AI models, in video and in stills.</p>
+  <div class="wrap">
+    <div class="top mono">
+      <span><b>ADDBLANK</b> / Jenny</span>
+      <span>For your job post: AI Video Expert for Ecom Ads</span>
+      <span>December 2026</span>
     </div>
-    <div class="stat">
-      <div class="n">10,185</div>
-      <p>AI images generated in the last 12 months, on Higgsfield alone.</p>
-    </div>
-  </header>
-
-  <div class="clips-cap mono"><span><b>&rarr;</b> AI video clips. The people are AI-generated.</span><span>Plays muted, on loop</span></div>
-  <div class="clips">
-    <figure class="clip">
-      <video src="video/tryon.mp4" poster="video/tryon.jpg" width="720" height="1280" muted loop playsinline autoplay preload="metadata" aria-label="A man changes from a grey T-shirt into a brown rib knit sweater in a hallway"></video>
-      <figcaption><b>Try-on clip</b><span>Tee to rib knit in one take, shot like a phone video.</span></figcaption>
-    </figure>
-    <figure class="clip">
-      <video src="video/fleece.mp4" poster="video/fleece.jpg" width="720" height="1280" muted loop playsinline autoplay preload="metadata" aria-label="A man in a cream fleece zip hoodie standing on a street, hands going into the pockets"></video>
-      <figcaption><b>Street clip</b><span>Fleece zip hoodie. The pile texture holds as he moves.</span></figcaption>
-    </figure>
-    <figure class="clip">
-      <video src="video/clogs.mp4" poster="video/clogs.jpg" width="720" height="1280" muted loop playsinline autoplay preload="metadata" aria-label="A man walking across snow in black quilted winter clogs"></video>
-      <figcaption><b>Walking clip</b><span>Quilted winter clogs on snow, on foot and in motion.</span></figcaption>
-    </figure>
+    <header class="hero">
+      <div>
+        <h1>Your clothes, on video. <span>No shoot.</span></h1>
+        <p class="lede">I'm Jenny, an AI visual designer in South Korea. I made this page for your ecom ads job. It's the work closest to what you asked for: clothing on AI models, in video and stills.</p>
+      </div>
+      <div class="stat">
+        <div class="n">10,185</div>
+        <p>images generated on Higgsfield in the past 12 months.</p>
+      </div>
+    </header>
   </div>
-</div>
 </div>
 
 <style>
@@ -126,8 +118,29 @@ a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offs
 </style>
 <section class="wrap sec">
   <div class="sec-head">
-    <h2>From product photo to video</h2>
-    <p>How one piece moves through my process. A plain product photo becomes an AI still, and the still becomes a clip you can cut into an ad.</p>
+    <h2>The clips</h2>
+    <p>Three short clips, three kinds of ad shot. Everyone you see is AI-generated.</p>
+  </div>
+  <div class="clips">
+    <figure class="clip">
+      <video src="video/tryon.mp4" poster="video/tryon.jpg" width="720" height="1280" muted loop playsinline preload="metadata" aria-label="A man changes from a grey T-shirt into a brown rib knit sweater in a hallway"></video>
+      <figcaption><b>Try-on</b><span>Tee to knit, filmed like a phone video.</span></figcaption>
+    </figure>
+    <figure class="clip">
+      <video src="video/fleece.mp4" poster="video/fleece.jpg" width="720" height="1280" muted loop playsinline preload="metadata" aria-label="A man in a cream fleece zip hoodie standing on a street, hands going into the pockets"></video>
+      <figcaption><b>Street</b><span>Fleece zip hoodie, hands in pockets.</span></figcaption>
+    </figure>
+    <figure class="clip">
+      <video src="video/clogs.mp4" poster="video/clogs.jpg" width="720" height="1280" muted loop playsinline preload="metadata" aria-label="A man walking across snow in black quilted winter clogs"></video>
+      <figcaption><b>Walking</b><span>Quilted winter clogs on snow.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <div class="sec-head">
+    <h2>Product photo to video</h2>
+    <p>One piece, start to finish. A plain product photo becomes a still, then a clip you can drop into an ad.</p>
   </div>
   <article class="pair flow">
     <div class="shots">
@@ -135,19 +148,19 @@ a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offs
       <div class="arrow" aria-hidden="true">&rarr;</div>
       <div class="shot"><img src="img/shoes-out.jpg" width="1000" height="1791" loading="lazy" alt="The same clogs worn by a model standing on snow"><span class="tag out">AI still</span></div>
       <div class="arrow" aria-hidden="true">&rarr;</div>
-      <div class="shot"><video src="video/clogs.mp4" poster="video/clogs.jpg" width="720" height="1280" muted loop playsinline autoplay preload="metadata" aria-label="The same clogs in a walking video clip on snow"></video><span class="tag out">AI video</span></div>
+      <div class="shot"><video src="video/clogs.mp4" poster="video/clogs.jpg" width="720" height="1280" muted loop playsinline preload="metadata" aria-label="The same clogs in a walking video clip on snow"></video><span class="tag out">AI video</span></div>
     </div>
     <div>
       <h3>Quilted winter clogs</h3>
-      <p><b>Kept:</b> ribbed wave quilting, sole shape and proportions, from the product photo through to the moving clip.</p>
+      <p><b>Kept:</b> the wave quilting, the sole shape, the proportions.</p>
     </div>
   </article>
 </section>
 
 <section class="wrap sec">
   <div class="sec-head">
-    <h2>Real pieces, kept accurate</h2>
-    <p>Real photo in, AI image out. Each pair shows the reference and the image I made from it. The models in the outputs are AI-generated.</p>
+    <h2>Stills from real product photos</h2>
+    <p>Each pair shows the photo I was given and the image I made from it. The models are AI-generated.</p>
   </div>
 
   <article class="pair lead">
@@ -157,8 +170,8 @@ a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offs
       <div class="shot"><img src="img/jackets-out.jpg" width="1000" height="1791" loading="lazy" alt="The same fleece jackets hanging on a rack in a shop, with a man browsing them"><span class="tag out">AI output</span></div>
     </div>
     <div>
-      <h3>Fleece jacket range, flat product shots to in-store scene</h3>
-      <p><b>Kept:</b> pile texture, curved side seams, collar and zip shape, consistent across the colour range in one frame.</p>
+      <h3>Fleece jackets, from flat product shots to an in-store scene</h3>
+      <p><b>Kept:</b> pile texture, curved side seams, collar and zip, across the colour range in one frame.</p>
     </div>
   </article>
 
@@ -171,7 +184,7 @@ a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offs
       </div>
       <div>
         <h3>Fleece track pants</h3>
-        <p><b>Kept:</b> double side stripe, drawcord with metal tips, the way the fabric stacks at the hem.</p>
+        <p><b>Kept:</b> the double side stripe, the metal-tipped drawcord, how the fabric stacks at the hem.</p>
       </div>
     </article>
 
@@ -183,7 +196,7 @@ a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offs
       </div>
       <div>
         <h3>Fleece zip hoodie</h3>
-        <p><b>Kept:</b> pile direction, zip pull, pocket placement, the exact grey-blue shade.</p>
+        <p><b>Kept:</b> pile direction, zip pull, pocket placement, the grey-blue shade.</p>
       </div>
     </article>
 
@@ -195,11 +208,11 @@ a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offs
       </div>
       <div>
         <h3>Corduroy wide pants</h3>
-        <p><b>Kept:</b> rib width, back pocket with leather patch, deep navy colour.</p>
+        <p><b>Kept:</b> rib width, the leather patch on the back pocket, the deep navy.</p>
       </div>
     </article>
   </div>
-  <p class="note">Brand names are left out. Images are shown for this proposal only.</p>
+  <p class="note">Brand names removed. Images shown for this proposal only.</p>
 </section>
 
 <style>
@@ -209,8 +222,8 @@ a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offs
 </style>
 <section class="wrap sec">
   <div class="sec-head">
-    <h2>Womenswear and activewear</h2>
-    <p>Studio and lifestyle stills in a campaign look. Natural skin, fabric that stretches and folds the way it should, and one consistent styling across the set.</p>
+    <h2>Activewear stills</h2>
+    <p>Studio and lifestyle shots in a campaign look, styled as one set.</p>
   </div>
   <div class="looks">
     <img src="img/active-1.jpg" width="880" height="1168" loading="lazy" alt="A woman in a black sports bra and brown leggings stretching forward against a green studio backdrop">
@@ -237,9 +250,9 @@ a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offs
       <div class="shot"><img src="img/beauty-out.jpg" width="1000" height="1337" loading="lazy" alt="A model holding the same serum bottle next to her face in warm sunlight"><span class="tag out">AI output</span></div>
     </div>
     <div>
-      <h2>Other products too</h2>
+      <h2>Not just apparel</h2>
       <div class="prose">
-        <p>The same process works outside apparel. Here the bottle shape, cap colour and label text carry over into a styled close-up with natural skin and light.</p>
+        <p>The same approach works for other products. Here the bottle shape, cap colour and label text all carry over into a styled close-up.</p>
       </div>
       <p class="note">Concept work for a sample brand of my own.</p>
     </div>
@@ -262,8 +275,8 @@ a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offs
   <div class="next">
     <h2>Start with one clip</h2>
     <div>
-      <p>I'd like to hear what kind of ads you have in mind.</p>
-      <p>A simple way to begin: send me one clothing piece and we run a small paid test, one short clip. If it looks real enough to run as an ad, we continue from there.</p>
+      <p>Tell me what kind of ads you're after.</p>
+      <p>The easy way to start: send me one piece and I'll make one short clip as a small paid test. If it looks real enough to run, we go from there.</p>
     </div>
   </div>
 </section>
@@ -279,17 +292,13 @@ a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offs
 <script>
 (function(){
   var vids=[].slice.call(document.querySelectorAll('video'));
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    vids.forEach(function(v){v.removeAttribute('autoplay');v.pause();v.controls=true;});
-    return;
-  }
-  if(!('IntersectionObserver' in window)) return;
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function play(v){var p=v.play();if(p&&p.catch)p.catch(function(){if(!v.closest('.bg'))v.controls=true;});}
+  if(still){vids.forEach(function(v){if(!v.closest('.bg'))v.controls=true;});return;}
+  if(!('IntersectionObserver' in window)){vids.forEach(play);return;}
   var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){
-      if(e.isIntersecting){var p=e.target.play();if(p&&p.catch)p.catch(function(){e.target.controls=true;});}
-      else e.target.pause();
-    });
-  },{threshold:.25});
+    es.forEach(function(e){if(e.isIntersecting)play(e.target);else e.target.pause();});
+  },{threshold:.2});
   vids.forEach(function(v){io.observe(v);});
 })();
 </script>
